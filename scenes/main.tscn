@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://eqyq7dat3rux"]
+
+[ext_resource type="PackedScene" uid="uid://cihcddg87ge4s" path="res://scenes/table.tscn" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://bj0djeo65yntq" path="res://scenes/player.tscn" id="2_0wfyh"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0wfyh"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0wfyh"]
+distance = -9.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_sugp2"]
+normal = Vector2(-1, 0)
+
+[node name="Main" type="Node2D" unique_id=1723836216]
+
+[node name="Table" parent="." unique_id=760427926 groups=["Grappleable"] instance=ExtResource("1_0wfyh")]
+position = Vector2(484, 362)
+
+[node name="Player" parent="." unique_id=207913261 groups=["Player"] instance=ExtResource("2_0wfyh")]
+position = Vector2(477, 191)
+
+[node name="Area" type="StaticBody2D" parent="." unique_id=1193208315]
+collision_layer = 3
+physics_material_override = SubResource("PhysicsMaterial_0wfyh")
+
+[node name="Floor" type="CollisionShape2D" parent="Area" unique_id=26746606]
+position = Vector2(495, 637)
+shape = SubResource("WorldBoundaryShape2D_0wfyh")
+debug_color = Color(0.8171414, 0, 0.4188594, 0.41960785)
+
+[node name="LeftWall" type="CollisionShape2D" parent="Area" unique_id=1946885154]
+position = Vector2(12, 214)
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_0wfyh")
+debug_color = Color(0.8171414, 0, 0.4188594, 0.41960785)
+
+[node name="RightWall" type="CollisionShape2D" parent="Area" unique_id=905936987]
+position = Vector2(1150, 270)
+shape = SubResource("WorldBoundaryShape2D_sugp2")
+metadata/_edit_group_ = true
+
+[node name="Table2" parent="." unique_id=1947296449 groups=["Grappleable"] instance=ExtResource("1_0wfyh")]
+position = Vector2(847, 169)

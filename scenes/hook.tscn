@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ceg586u0vtbeo"]
+
+[ext_resource type="Script" uid="uid://4a6cydla88l7" path="res://scenes/Hook.cs" id="1_lmb2r"]
+[ext_resource type="Texture2D" uid="uid://c8hnavx1knng5" path="res://art/hook.png" id="1_p5w6b"]
+
+[node name="Hook" type="Area2D" unique_id=664505851]
+rotation = -0.005451261
+collision_layer = 2
+script = ExtResource("1_lmb2r")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1780603900]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_p5w6b")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1131967966]
+polygon = PackedVector2Array(-1, -18, -4, -15, -11, 0, -11, 7, -8, 10, 9, 10, 12, 7, 12, 0, 4, -15, 1, -18)
+
+[connection signal="body_entered" from="." to="." method="OnBodyEntered"]
