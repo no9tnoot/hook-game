@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://wwpwraq60fqp" path="res://art/gnome.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://bcldwu43vcjnc" path="res://scenes/Player.cs" id="1_g2els"]
 [ext_resource type="PackedScene" uid="uid://ceg586u0vtbeo" path="res://scenes/hook.tscn" id="3_qhqgy"]
+[ext_resource type="PackedScene" uid="uid://c0g4l4vvqg7wv" path="res://scenes/rope.tscn" id="4_dqkch"]
 
 [node name="Player" type="RigidBody2D" unique_id=941901261]
 lock_rotation = true
@@ -21,3 +22,8 @@ rotation = 2.3561945
 
 [node name="FloorChecker" type="RayCast2D" parent="." unique_id=449414703]
 target_position = Vector2(0, 36)
+
+[node name="Rope" parent="." unique_id=2060384760 instance=ExtResource("4_dqkch")]
+scale = Vector2(0.1, 0.1)
+mass = 0.001
+gravity_scale = -8.0

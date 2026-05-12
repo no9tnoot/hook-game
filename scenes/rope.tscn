@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c0g4l4vvqg7wv"]
+
+[ext_resource type="Texture2D" uid="uid://bi3qx8548is54" path="res://art/rope.png" id="1_icxtj"]
+
+[node name="Rope" type="RigidBody2D" unique_id=2060384760]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1933129276]
+position = Vector2(3, 30)
+scale = Vector2(0.16640614, 0.20468761)
+texture = ExtResource("1_icxtj")
